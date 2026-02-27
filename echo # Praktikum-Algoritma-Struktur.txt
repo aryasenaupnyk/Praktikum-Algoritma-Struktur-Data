@@ -1,0 +1,7 @@
+echo "# Praktikum-Algoritma-Struktur-Data" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/aryasenaupnyk/Praktikum-Algoritma-Struktur-Data.git
+git push -u origin main

@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+void tulalit(int *x, int *y) {
+
+}
+
+int main() {
+	int x=5;
+	int y=10
+	
+    
+	cout << "nilai awal x :" << x << " dan y: " << y << endl;
+	cout << endl;
+	
+	tulalit(&x, &y);
+	cout << "nilai akhir x:"
+	
+	
+	}
